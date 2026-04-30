@@ -1,4 +1,4 @@
-# StudentDatabaseTkinter
+# Student Database Tkinter
 An interface for the student database I made as a result of learning Python libraries back in August 2024.
 
 It's a desktop-based CRUD application designed to manage student records, grades, and academic performance. Built with Python using the Tkinter library for the graphical interface and a file-based system for data storage. Built using Tkinter and os libraries.
